@@ -1,2 +1,3 @@
 ^replicateProxEst_.*[.]tar[.]gz$
 ^.*[.]Rcheck$
+^publication-output$

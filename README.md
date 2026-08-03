@@ -33,7 +33,7 @@ output generation are written in R.
 
 ```sh
 Rscript inst/scripts/run_replication.R \
-  --output=../publication-output \
+  --output=publication-output \
   --mc=5000 \
   --seed=17
 ```
@@ -43,7 +43,7 @@ The same run can be launched from R:
 ```r
 library(replicateProxEst)
 run_replication(
-  output_directory = "../publication-output",
+  output_directory = "publication-output",
   config = publication_config(mc = 5000, seed = 17)
 )
 ```
@@ -53,13 +53,14 @@ For a quick end-to-end check, use `--quick`; it follows the same code path with
 
 ```sh
 Rscript inst/scripts/run_replication.R \
-  --output=../smoke-output \
+  --output=smoke-output \
   --quick
 ```
 
 ## Outputs
 
-The command creates:
+The repository includes the verified output from the publication run in
+`publication-output/`. Rerunning the command recreates these files:
 
 ```text
 publication-output/
